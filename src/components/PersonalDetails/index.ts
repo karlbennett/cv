@@ -1,0 +1,1 @@
+export { PersonalDetails, usePersonal } from "./PersonalDetails";
